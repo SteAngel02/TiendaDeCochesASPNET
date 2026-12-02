@@ -1,6 +1,6 @@
 # AppForSEII2526 · Gestión de un concesionario de coches
  
-Aplicación web para gestionar un concesionario: compra, alquiler y reseñas de coches. Está hecha con **ASP.NET Core (.NET 8)**, **Entity Framework Core** y **Blazor**.
+Aplicación web para gestionar un concesionario: compra, alquiler, reseñas, reservas y mantenimientos de coches. Está hecha con **ASP.NET Core (.NET 8)**, **Entity Framework Core** y **Blazor**.
  
 Es el proyecto en equipo de la asignatura **Ingeniería del Software II** (Grado en Ingeniería Informática, UCLM, curso 2025-26). Lo desarrollamos cuatro personas entre septiembre y diciembre de 2025, en sprints, con issues, ramas por tarea y pull requests. El repositorio original, con las issues y los pull requests, está en [ISII-2526-GrupoB-PorfaCompila/ISII2526PorfaCompila](https://github.com/ISII-2526-GrupoB-PorfaCompila/ISII2526PorfaCompila).
  
@@ -37,7 +37,7 @@ Desarrollé este caso de uso completo, desde el modelo hasta las pruebas:
 - **Interfaz en Blazor:** las páginas de selección, detalle y creación del alquiler.
 - **Tests de interfaz con Selenium** y documentación de los casos de prueba.
 - **Script de base de datos de prueba** común para todo el equipo.
-El resto de casos de uso (comprar y reseñar coches) los desarrollaron mis compañeros [Francisco Sánchez](https://github.com/PacoSanchez26), [Elías Lucas](https://github.com/Elias100cas) y [Carlos Camacho](https://github.com/CarlosJ2004).
+El resto de casos de uso (comprar, reseñar y mantenimiento de coches) los desarrollaron mis compañeros [Francisco Sánchez](https://github.com/PacoSanchez26), [Elías Lucas](https://github.com/Elias100cas) y [Carlos Camacho](https://github.com/CarlosJ2004).
  
 ## Cómo ejecutarlo
  
