@@ -1,161 +1,68 @@
-#[Instrucciones en Espa�ol para Grupo A y Grupo B](#instrucciones-para-utilizar-esta-plantilla).
-
-#[Instructions in English for Group I](#instructions-to-use-this-template).
-
-# Instrucciones para utilizar esta plantilla.
-
-## 1. Cree la organizaci�n 
-
-Cree la organizaci�n para su equipo con el nombre **ISII-2526-GrupoX-Team**, donde GrupoX puede ser GrupoA o GrupoB siguiendo las instrucciones disponibles en: �
-[Create an organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
-- Establezca que dicha organizaci�n pertenece a su **cuenta personal**. 
-
-
-**1.1 A�ada un equipo a su organizaci�n**
-Siga las instrucciones para crear el equipo [Creating an organization team](https://docs.github.com/en/organizations/organizing-members-into-teams/creating-a-team)
-
-
-**1.2 A�ada miembros al equipo de su organizaci�n**
-Siga las instrucciones para a�adir miembros [Adding organization members to a team](https://docs.github.com/en/organizations/organizing-members-into-teams/adding-organization-members-to-a-team)
-
-## 2. Crear el proyecto
-Cree su proyecto con el nombre ISII2526TeamName utilizando la plantilla disponible en: [Plantilla](https://github.com/orgs/Ingenieria-del-Software-II-ESIIAB/projects/14/views/1)
-ADVERTENCIA: el nombre del proyecto NO PUEDE CONTENER ESPACIOS NI CARACTERES NO ALFAB�TICOS
-- Establece que **el propietario es la organizaci�n que acabas de crear.**
-
-
-## 3. Clone el repositorio
-
-Cree el repositorio de su equipo con el nombre **ISII2526TeamName** utilizando esta plantilla: [Plantilla](https://github.com/Ingenieria-del-Software-II-ESIIAB/SEII-IPO-template)
-- Siga las instrucciones disponibles en: �
-[Create a repository from a template](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template).
-- Estableca que el **propietario (owner) es la organizaci�n que acaba de crear**.
-- Estableca la visibilidad (visibility) **como p�blica**.
-- Enlace el repositorio con el proyecto creado antes [Adding your project to a repository](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/adding-your-project-to-a-repository)
-
-## 4. Configure el repositorio de su equipo.
-
-**4.1. En la rama development modificar el archivo `info.yml`.**
-
-```yaml
-project:
-  name: 'ISII-2526-GrupoX-Team'
-  owner: 'GrupoX'
-  teamId: 'Team'
-  identities: {}
-  notifications:
-    email: 'member1@alu.uclm.es,member2@alu.uclm.es,member3@alu.uclm.es,member4@alu.uclm.es'
-  members:
-    member1:
-      name: 'Name1'
-      surname: 'Surname1' 
-      githubUsername: 'Name1gitUserName1'
-    member2:
-      name: 'Name2'
-      surname: 'Surname2' 
-      githubUsername: 'Name1gitUserName2'
-    member3:
-      name: 'Name3'
-      surname: 'Surname3' 
-      githubUsername: 'Name1gitUserName3'
-    member4:
-      name: 'Name4'
-      surname: 'Surname4' 
-      githubUsername: 'Name1gitUserName4'
+# AppForSEII2526 · Gestión de un concesionario de coches
+ 
+Aplicación web para gestionar un concesionario: compra, alquiler y reseñas de coches. Está hecha con **ASP.NET Core (.NET 8)**, **Entity Framework Core** y **Blazor**.
+ 
+Es el proyecto en equipo de la asignatura **Ingeniería del Software II** (Grado en Ingeniería Informática, UCLM, curso 2025-26). Lo desarrollamos cuatro personas entre septiembre y diciembre de 2025, en sprints, con issues, ramas por tarea y pull requests. El repositorio original, con las issues y los pull requests, está en [ISII-2526-GrupoB-PorfaCompila/ISII2526PorfaCompila](https://github.com/ISII-2526-GrupoB-PorfaCompila/ISII2526PorfaCompila).
+ 
+![.NET](https://img.shields.io/badge/.NET%208-512BD4?style=flat&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat&logo=blazor&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat)
+![xUnit](https://img.shields.io/badge/xUnit-5C2D91?style=flat)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+ 
+<!-- Captura de la pantalla de alquiler aquí -->
+ 
+## Arquitectura
+ 
 ```
-
-- Donde, GrupoX puede ser GrupoA, GrupoB, o GrupoI, y Team es el nombre del equipo
-    > Por ejemplo, el equipo "TheLeaders" matriculado en el GrupoI ser�a:
-    >```yaml
-    >name: 'ISII-2526-GrupoI-TheLeaders'
-    >owner: 'GrupoI'
-    >teamId: 'TheLeaders'
-    >```
-
-- Sustituir los datos de cada memberN por los del miembro real.
-- Si el n�mero de miembros es 3 entonces, eliminar member4 de la secci�n `members`.
-- Modificar la cadena de `notifications.email` para que contengan s�lo los correos @alu.uclm.es de todos los miembros separados por comas y sin espacios.
-
-**4.2. A�ada los miembros de su equipo al repo.**
-- Invite al Equipo que ha creado a su repositorio con el Role **Write**:[Inviting a team](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository#inviting-a-team-or-person)
-
-
-
-
-# Instructions to use this template.
-
-## 1. Create the organisation
-
-Create your team's organisation with the name **ISII-2526-GrupoI-Team** where Team is the name of your team:
-- Follow the instructions available at 
-[Create an organisation](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
-- Establish that this organisation **belongs to your personal account**
-
-- 
-**1.1 Add a team to your organisation**
-Follow the instructions to create the team [Creating an organisation team](https://docs.github.com/en/organizations/organizing-members-into-teams/creating-a-team)
-
-
-**1.2 Add members to your organisation team**
-Follow the instructions to add members [Adding organisation members to a team](https://docs.github.com/en/organizations/organizing-members-into-teams/adding-organization-members-to-a-team)
-
-## 2. Create the Project
-Create your project with the name ISII2526TeamName using the template available at: [Template](https://github.com/orgs/Ingenieria-del-Software-II-ESIIAB/projects/14/views/1)
-WARNING: the project name CANNOT CONTAIN SPACES OR NON-ALPHABETICAL CHARACTERS
-- Establish that **the owner is the organisation you have just created.**
-
-## 3. Clone the repository
-
-Create your team's repository with the name **ISII2526TeamName**, using this template:
-[Template](https://github.com/Ingenieria-del-Software-II-ESIIAB/SEII-IPO-template).
-- Follow the instructions available at:  
-[Create a repository from a template](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template).
-- Establish that **the owner is the organisation you have just created.**
-- Establish that **Visibility is Public.**
-- Link the repo with the project you have just created [Adding your project to a repository](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/adding-your-project-to-a-repository)
-
-## 4. Configure your team's repository.
-
-**4.1. In the development branch, modify the `info.yml` file.**
-
-```yaml
-project:
-  name: 'ISII-2526-GrupoX-Team'
-  owner: 'GrupoX'
-  teamId: 'Team'
-  identities: {}
-  notifications:
-    email: 'member1@alu.uclm.es,member2@alu.uclm.es,member3@alu.uclm.es,member4@alu.uclm.es'
-  members:
-    member1:
-      name: 'Name1'
-      surname: 'Surname1' 
-      githubUsername: 'Name1gitUserName1'
-    member2:
-      name: 'Name2'
-      surname: 'Surname2' 
-      githubUsername: 'Name1gitUserName2'
-    member3:
-      name: 'Name3'
-      surname: 'Surname3' 
-      githubUsername: 'Name1gitUserName3'
-    member4:
-      name: 'Name4'
-      surname: 'Surname4' 
-      githubUsername: 'Name1gitUserName4'
+src/
+├── AppForSEII2526.API    → API REST (ASP.NET Core Web API, EF Core, Identity)
+└── AppForSEII2526.Web    → Interfaz web (Blazor) que consume la API
+test/
+├── AppForSEII2526.UT     → Tests unitarios de los controladores (xUnit + Moq)
+└── AppForSEII2526.UIT    → Tests de interfaz end-to-end (Selenium)
 ```
-
-- Where GroupX must be GroupI, and Team is the name of the team
-    > For example, the team �TheLeaders� registered in GroupI would be:
-    >```yaml
-    >name: 'ISII-2526-GrupoI-TheLeaders'
-    >owner: 'GroupI'
-    >teamId: 'TheLeaders'
-    >```
-- Replace the data for each memberN with that of the actual member.
-- If the number of members is 3, delete member4 from the `members` section.
-- Modify the `notifications:email` string so that it only contains the @alu.uclm.es email addresses of all members, separated by commas and without spaces.
-
-**4.2. Add your team members to the team.**
-
-- Invite the Team you have created with the Role **Write**:[Inviting a team](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository#inviting-a-team-or-person)
+ 
+- **Datos:** Entity Framework Core con enfoque Code First y migraciones, sobre SQL Server. Los tests usan SQLite en memoria.
+- **Autenticación:** ASP.NET Core Identity.
+- **Integración continua:** GitHub Actions compila la solución y ejecuta los tests en cada push y en cada pull request.
+## Mi parte: caso de uso «Alquilar coches»
+ 
+Desarrollé este caso de uso completo, desde el modelo hasta las pruebas:
+ 
+- **Modelo de datos:** las entidades `Car`, `Rental` y `RentalItem` con sus restricciones, el diagrama de clases y la migración.
+- **API:** endpoints para seleccionar coches disponibles (GET), consultar el detalle de un alquiler (GET) y crearlo (POST), con sus DTO.
+- **Tests unitarios** de los tres endpoints con xUnit y Moq.
+- **Interfaz en Blazor:** las páginas de selección, detalle y creación del alquiler.
+- **Tests de interfaz con Selenium** y documentación de los casos de prueba.
+- **Script de base de datos de prueba** común para todo el equipo.
+El resto de casos de uso (comprar y reseñar coches) los desarrollaron mis compañeros [Francisco Sánchez](https://github.com/PacoSanchez26), [Elías Lucas](https://github.com/Elias100cas) y [Carlos Camacho](https://github.com/CarlosJ2004).
+ 
+## Cómo ejecutarlo
+ 
+Requisitos: **.NET 8 SDK** y **SQL Server LocalDB** (se instala con Visual Studio).
+ 
+```bash
+git clone https://github.com/SteAngel02/AppForSEII2526.git
+cd AppForSEII2526
+ 
+# Crear la base de datos
+dotnet ef database update --project src/AppForSEII2526.API
+ 
+# Arrancar la API y la web (en dos terminales)
+dotnet run --project src/AppForSEII2526.API
+dotnet run --project src/AppForSEII2526.Web
+```
+ 
+En Visual Studio, también puedes abrir `AppForSEII2526.sln` y configurar la API y la web como proyectos de inicio múltiples.
+ 
+Para ejecutar los tests unitarios:
+ 
+```bash
+dotnet test test/AppForSEII2526.UT
+```
+ 
+## Licencia
+ 
+GPL-3.0
